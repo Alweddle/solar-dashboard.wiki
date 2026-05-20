@@ -2,7 +2,7 @@
 
 Bienvenue dans la documentation complète du système de monitoring photovoltaïque.
 
-> **Production cumulée : 7 352 kWh | Gains : 1 353 € | Depuis août 2024**
+> **Production cumulée : 7 352 kWh | Gains : 1 353 € | Depuis août 2024 à mai 2026**
 
 ---
 
